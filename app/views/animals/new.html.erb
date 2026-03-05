@@ -1,0 +1,10 @@
+<h1>Found an Animal? Enter info here:</h1>
+<%= simple_form_for @animal do |f| %>
+  <%= f.input :kind, collection: Animal::KINDS %>
+  <%= f.input :description %>
+  <%= f.input :address %>
+  <%= f.input :found_at %>
+  <div class="d-grid">
+    <%= f.submit "Save Info", class: 'btn btn-primary' %>
+  </div>
+<% end %>

@@ -1,0 +1,17 @@
+<h1>All Animals Found</h1>
+<p>
+  <%= link_to "Add Found Animal", new_animal_path, class: 'btn btn-success' %>
+</p>
+<div class="row">
+  <% @animals.each do |animal| %>
+    <div class="col-4">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title"><%= animal.kind %></h5>
+          <p class="card-text"><%= animal.description %></p>
+          <%= link_to "Ver Detalhes", animal_path(animal), class: 'btn btn-primary' %>
+        </div>
+      </div>
+    </div>
+  <% end %>
+</div>

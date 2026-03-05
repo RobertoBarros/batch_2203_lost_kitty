@@ -1,0 +1,11 @@
+<h1>Info about the found animal</h1>
+<h2><%= @animal.kind %></h2>
+<p><%= @animal.description %></p>
+<p>Found in address: <%= @animal.address %></p>
+<p>Found At: <%= @animal.found_at %></p>
+<p>
+  <%= link_to "Voltar", animals_path, class: 'btn btn-primary' %>
+</p>
+<p>
+  <%= link_to "It's my Pet!", animal_path(@animal), class: 'btn btn-danger', data: { turbo_method: :delete, turbo_confirm: "Are you Sure?" } %>
+</p>
